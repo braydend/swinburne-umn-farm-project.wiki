@@ -1,6 +1,10 @@
 # API Endpoints
 Data can be logged to the server via HTTP POST requests to the following API endpoints.
-
+<table>
+<tr>
+<th>Sensor</th>
+</tr>
+</table>
 **Temperature**
 [URL]/api/temperature
 location_id (int)
