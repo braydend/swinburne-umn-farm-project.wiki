@@ -3,34 +3,79 @@ Data can be logged to the server via HTTP POST requests to the following API end
 <table>
 <tr>
 <th>Sensor</th>
+<th>Endpoint</th>
+<th>Data to be sent (JSON array)</th>
 </tr>
-</table>
-**Temperature**
+<tr>
+<td>
+Temperature
+</td>
+<td>
 [URL]/api/temperature
+</td>
+<td>
 location_id (int)
 rainfall (float(2))
-
-**Moisture**
+</td>
+</tr>
+<tr>
+<td>
+Moisture
+</td>
+<td>
 [URL]/api/moisture
+</td>
+<td>
 location_id (int)
 moisture (tinyint(2))
-
-**Humidity**
+</td>
+</tr>
+<tr>
+<td>
+Humidity
+</td>
+<td>
 [URL]/api/humidity
+</td>
+<td>
 location_id (int)
 humidity (float(2))
-
-**pH**
+</td>
+</tr>
+<tr>
+<td>
+pH
+</td>
+<td>
 [URL]/api/acidity
+</td>
+<td>
 location_id (int)
 acidity (float(2))
-
-**Rainfall**
+</td>
+</tr>
+<tr>
+<td>
+Rainfall
+</td>
+<td>
 [URL]/api/rain
+</td>
+<td>
 location_id (int)
 rainfall (float(2))
-
-**Battery Level**
+</td>
+</tr>
+<tr>
+<td>
+Battery Level
+</td>
+<td>
 [URL]/api/battery
+</td>
+<td>
 location_id (int)
 rainfall (float(2))
+</td>
+</tr>
+</table>
