@@ -2,7 +2,7 @@
 Data can be logged to the server via HTTP POST requests to the following API endpoints.
 
 **Temperature**
-<URL>/api/temperature
+[URL]/api/temperature
 location_id (int)
 rainfall (float(2))
 
